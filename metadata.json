@@ -1,0 +1,6 @@
+{
+  "name": "AturAja Kosanku",
+  "description": "Atur uang saku, stok barang kos, bahan makanan, dan resep harian dalam satu dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
